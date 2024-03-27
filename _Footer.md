@@ -1,1 +1,1 @@
-This is a footer
+Take your time now, it'll be alright. 
