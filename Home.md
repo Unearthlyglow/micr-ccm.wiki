@@ -1,1 +1,1 @@
-Welcome to the sveltego wiki!
+Welcome!
